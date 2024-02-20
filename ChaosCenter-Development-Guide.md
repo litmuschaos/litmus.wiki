@@ -161,8 +161,6 @@ yarn dev
 
 > It’ll prompt you to start the development server at port `8185` or any other port than 3000 since it is already being used by the auth server.
 
-> NOTE: For the local development setup to work correctly, you will have to enable a CORS extension on your browser; you can find one here or use one of your own preference.
-
 Once you are able to see the Login Screen of Litmus use the following default credentials
 
 ```bash
