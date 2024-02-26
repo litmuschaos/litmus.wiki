@@ -147,7 +147,7 @@ LitmusChaos project adopted [layered architecture](https://github.com/bxcodec/go
 
 ![architecture of LitmusChaos Backend](https://github.com/litmuschaos/litmus/assets/53862866/1df4682d-3242-49f7-b2c7-df6d90000791)
 
-By applying this architecture, we can see the effect of low coupling and high cohesion. Changes to GraphQL logic only require modifications to the resolver layer, and changes to business logic only require modifications to the service layer. Changes to MongoDB logic only require changes to the operator layer. Since we will be testing on all layers, there is no need to test the sub-layers of each layer, so we mock the sub-layers. In LitmusChaos, we used a library called [testify](https://github.com/stretchr/testify) for mocking.
+By applying this architecture, we can see the effect of low coupling and high cohesion. Changes to GraphQL logic only require modifications to the resolver layer, and changes to business logic only require modifications to the service layer. Changes to MongoDB logic only require changes to the operator layer. Since we will be testing on all layers, there is no need to test the sub-layers of each layer, so we mock the sub-layers. In LitmusChaos, we used the [testify](https://github.com/stretchr/testify) and [mockery](https://vektra.github.io/mockery/latest/) libraries for mocking. If you want to create mock implementations of Golang interfaces, generate them with `mockery`.
 
 Here’s an example. In graphql-server, [ChaosHubService](https://github.com/litmuschaos/litmus/blob/master/litmus-portal/graphql-server/pkg/chaoshub/service.go) needs a `MongoOperator` to interact with MongoDB. But in unit tests, We don’t have to use real databases, We mocked `MongoOperator`.
 
