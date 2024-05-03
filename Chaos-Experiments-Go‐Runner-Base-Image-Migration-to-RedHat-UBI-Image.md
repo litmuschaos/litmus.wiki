@@ -100,7 +100,7 @@ root       11992  0.0  0.1  16096  7688 ?        S    10:37   0:00 sudo nsenter 
 root       11994  0.0  0.1 1233864 7684 ?        Sl   10:37   0:00 toxiproxy-server -host=0.0.0.0
 ```
 
-## Binaries Versions Matrix (Not maintained by us), we should try to match all to avoid issues - 
+## Binaries Versions Matrix (Not maintained by us), we should try to match all to avoid issues 
 
 <table>
 <tr>
@@ -125,7 +125,7 @@ root       11994  0.0  0.1 1233864 7684 ?        Sl   10:37   0:00 toxiproxy-ser
 </tr>
 </table>
 
-## Final changes on high level -
+## Final changes on high level
 
 - Base Image - Hardened Alpine image (litmuschaos/experiment-alpine) will be replaced with registry.access.redhat.com/ubi9/ubi:9.3 
 
