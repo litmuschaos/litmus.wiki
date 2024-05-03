@@ -1,6 +1,7 @@
-## This documentation will take us through the changes required for UBI Migration of Chaos Experiment Image.
+This documentation will take us through the changes required for UBI Migration of Chaos Experiment Image.
 
-### What should be validated/tested once migration is completed?
+## What should be validated/tested once migration is completed?
+
 - All Experiments should be able to execute fine.
 - All required binaries or OS level packages should be available.
 - All permissions should be checked with respect to all binaries used by the experiments.
